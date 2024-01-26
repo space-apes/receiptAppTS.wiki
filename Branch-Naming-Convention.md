@@ -1,0 +1,1 @@
+ISSUENUMBER_['hotfix' | 'feature']_SHORTDESCRIPTION 
