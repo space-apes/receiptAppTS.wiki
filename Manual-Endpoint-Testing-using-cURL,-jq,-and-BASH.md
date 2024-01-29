@@ -26,8 +26,8 @@ We want to test a successful case of the login endpoint, supplying valid credent
 POST_login_success_1() {
 
     payload='{
-        "email": "testUser1@test.com",
-        "password": "testuser1password"
+        "email": "xxxx@xxxx.com",
+        "password": "xxxxxxxxx"
     }';
 
     curl \
@@ -40,7 +40,24 @@ POST_login_success_1() {
 }
 ```
 
-finally, test the endpoint by navigating to the `expressBE/curlTests` directory and running `./curlTests.sh POST_login_success_1`
+finally, test the endpoint by navigating to the `expressBE/curlTests` directory and running `./curlTests.sh POST_login_success_1` which will show you 
+
+```
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Set-Cookie: jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoidGVzdFVzZXIxIHQuIiwicm9vbU5hbWUiOiI2OWZkMWM2ZSIsImlhdCI6MTcwNjQ4ODEzMCwiZXhwIjoxNzA2NDkxNzMwfQ.0UJec_ptmQHO_K1U6Toi-ioDXjZVOKl5FM2q88GREAI; Max-Age=3600; Path=/; Expires=Mon, 29 Jan 2024 01:28:50 GMT; HttpOnly
+Content-Type: application/json; charset=utf-8
+Content-Length: 36
+ETag: W/"24-62FlJziTMCcPza/HsbtYxHXZggE"
+Date: Mon, 29 Jan 2024 00:28:50 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"successfully logged in"}
+```
+
+
 
 ## final notes 
 you can test for changes to cookies with `--cookie-jar` option, and you can supply saved cookies in requests with `--cookie`. 
