@@ -20,5 +20,7 @@
 - each service should have 
 ## error handling and logging 
 - each micro service will have/throw custom errors and error handlers 
-- error handler will generate HTTP error response JSONs 
+- business logic level (most likely service) will throw error
+- controller will propagate error
+- error handler middleware will generate HTTP error response JSONs 
 - logged at gateway level 
