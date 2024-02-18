@@ -1,4 +1,10 @@
 ## introduction
+
+## services 
+- users 
+- sessions (JWT provider / checker) 
+- transactions (persisting all receipt, user->item mappings, and payment info after being finalized)
+- receiptData (receipt data while a session is currently happening. maybe merge this with session) 
 ## app structure
 - gateway (URLs are proxied to load balancers)
   - DOCKERFILE 
