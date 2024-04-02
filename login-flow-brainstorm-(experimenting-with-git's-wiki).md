@@ -8,9 +8,11 @@
 - there are transactions that either have not occurred yet (invalid room numbers), are currently occurring, or have been resolved and persisted
 - finally there is the actual home/landing page for the web app and also a referral link flow for non-initiator users
 
+
 ### high level rough sequence
 - client navigates to landing page 
 - client proceeds as guest, logs in, or creates new user 
+- client is given JWT with their `userId` (-1 for guest) and `roomName` 
 - client transitions to receipt scan page 
 - scan receipt 
 - client transitions to 'receipt ok?' page to confirm or make manual adjustments 
